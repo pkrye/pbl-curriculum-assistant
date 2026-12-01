@@ -1,2 +1,38 @@
-# pbl-curriculum-assistant
-Beta installers for the PBL Curriculum Assistant Anki add-on.
+# PBL Curriculum Assistant
+
+Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
+
+**[Download the 1.6 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.6.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+
+## Install the beta
+
+You’ll need Anki Desktop 26.09.4 or later and an AnKing deck already installed in your profile.
+
+1. Download the file ending in `.ankiaddon` using the link above.
+2. In Anki, open **Tools → Add-ons → Install from file** and choose the downloaded file.
+3. Restart Anki. You’ll see **PBL** in the menu bar beside **File** and **Edit**.
+
+## Study your first chapter
+
+1. Open **PBL → Choose chapters…**, expand a textbook, and check **Unsuspend cards** beside your assigned chapter. EKG sessions are grouped under **Workshops**.
+2. **Add chapter tags** is checked by default for each chapter you select. Leave it checked if you want to find those notes later in Anki’s Browser. You can also enter a personal tag such as `Exam1::Cardiology`.
+3. Click **Preview**. Check how many cards will be unsuspended, how many new cards would be added, and whether any assigned notes are missing from your collection. You can go back and change your choices.
+4. Click **Apply** when the preview matches what you want to study. Anki’s usual daily limits still apply.
+
+### Optional study tools
+
+| If you want to… | Choose |
+| --- | --- |
+| Cover assigned material beyond the matched AnKing cards | **Add supplemental gap cards**. This adds new cards. Each chapter shows its available count, and the preview shows how many are actually missing. The suggested destination is **Paul’s Gap Cards** under your AnKing deck. |
+| Study a chapter together while keeping cards in their home decks | **Create a deck from selected study material → Filtered deck**. Practice starts with rescheduling off. A **Regular subdeck** permanently moves the selected cards to the destination you choose. |
+| Find several chapters in Anki’s Browser | **Copy Search Query**. After applying the chapter tags, paste the combined search into **Browse**. |
+
+## Backups and undo
+
+Before Apply changes your collection, the assistant creates a backup and verifies it by restoring a temporary copy. If verification fails, Apply stops. To reverse a completed run immediately, choose **Edit → Undo PBL Curriculum Assistant**. For later recovery, use **File → Switch Profile → Open Backup** and select the backup shown after Apply. Restoring also rolls back reviews completed since that backup.
+
+## Updates and beta feedback
+
+Starting with 1.6, **PBL → Check for add-on updates…** gets new installers directly from GitHub. Restart Anki after installing an update. The installer includes a chapter catalog for offline selection. The chapter picker checks Google Drive for newer chapters and downloads supplemental gap files when selected. Neither a GitHub account nor Drive for desktop is required.
+
+If something looks wrong, include your Anki version, add-on version, chapter, and the exact message you saw. Keep personal collection files and backups private. [Report a beta issue](https://github.com/pkrye/pbl-curriculum-assistant/issues)
