@@ -2,7 +2,7 @@
 
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
 
-**[Download the 1.6 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.6.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+**[Download the 1.7 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.7.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
 
 ## Install the beta
 
@@ -19,13 +19,21 @@ You’ll need Anki Desktop 26.09.4 or later and an AnKing deck already installed
 3. Click **Preview**. Check how many cards will be unsuspended, how many new cards would be added, and whether any assigned notes are missing from your collection. You can go back and change your choices.
 4. Click **Apply** when the preview matches what you want to study. Anki’s usual daily limits still apply.
 
+Search by textbook, chapter, or workshop. **Show selected** narrows the list to your picks. **All chapters** selects a textbook for unsuspension. Gap cards start unchecked for each chapter.
+
+Use **Save selection…** to name an exam list. **Load selection…** restores its tag and gap choices and previews them against your current collection. After Apply, **Show cards in Browse** opens the exact cards from that run.
+
 ### Optional study tools
 
 | If you want to… | Choose |
 | --- | --- |
-| Cover assigned material beyond the matched AnKing cards | **Add supplemental gap cards**. This adds new cards. Each chapter shows its available count, and the preview shows how many are actually missing. The suggested destination is **Paul’s Gap Cards** under your AnKing deck. |
+| Cover assigned material beyond the matched AnKing cards | **Add gap cards** beside each chapter you want to supplement. This adds new cards. Each chapter shows its available count, and the preview shows how many are actually missing. The suggested destination is **Paul’s Gap Cards** under your AnKing deck. |
 | Study a chapter together while keeping cards in their home decks | **Create a deck from selected study material → Filtered deck**. Practice starts with rescheduling off. A **Regular subdeck** permanently moves the selected cards to the destination you choose. |
 | Find several chapters in Anki’s Browser | **Copy Search Query**. After applying the chapter tags, paste the combined search into **Browse**. |
+
+## Protect custom tags in AnkiHub
+
+With AnkiHub installed, choose **PBL → Copy protected tags for AnkiHub…**. Review the names and copy the list. In your AnkiHub deck’s **Manage protected data** settings, append the names to your existing protected tags and save. AnkiHub matches each name anywhere in a tag hierarchy.
 
 ## Backups and undo
 
