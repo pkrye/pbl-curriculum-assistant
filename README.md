@@ -2,7 +2,7 @@
 
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
 
-**[Download the 1.7 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.7.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+**[Download the 1.8 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.8.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
 
 ## Install the beta
 
@@ -16,8 +16,9 @@ You’ll need Anki Desktop 26.09.4 or later and an AnKing deck already installed
 
 1. Open **PBL → Choose chapters…**, expand a textbook, and check **Unsuspend cards** beside your assigned chapter. EKG sessions are grouped under **Workshops**.
 2. **Add chapter tags** is checked by default for each chapter you select. Leave it checked if you want to find those notes later in Anki’s Browser. You can also enter a personal tag such as `Exam1::Cardiology`.
-3. Click **Preview**. Check how many cards will be unsuspended, how many new cards would be added, and whether any assigned notes are missing from your collection. You can go back and change your choices.
-4. Click **Apply** when the preview matches what you want to study. Anki’s usual daily limits still apply.
+3. Click **Next page**. Check how many cards will be unsuspended, how many new cards would be added, and whether any assigned notes are missing from your collection. You can go back and change your choices.
+4. If selected cards are in filtered decks, review the list or use **Click here to view cards in Browse**. Return to the picker and approve the listed moves. Apply returns those cards to their home decks before moving eligible cards into any study deck you requested.
+5. Click **Apply** when the preview matches what you want to study. Anki’s usual daily limits still apply.
 
 Search by textbook, chapter, or workshop. **Show selected** narrows the list to your picks. **All chapters** selects a textbook for unsuspension. Gap cards start unchecked for each chapter.
 
@@ -27,7 +28,7 @@ Use **Save selection…** to name an exam list. **Load selection…** restores i
 
 | If you want to… | Choose |
 | --- | --- |
-| Cover assigned material beyond the matched AnKing cards | **Add gap cards** beside each chapter you want to supplement. This adds new cards. Each chapter shows its available count, and the preview shows how many are actually missing. The suggested destination is **Paul’s Gap Cards** under your AnKing deck. |
+| Cover assigned material beyond the matched AnKing cards | **Add gap cards** beside each chapter you want to supplement. This adds new cards. Each chapter shows its available count, and the preview shows how many are actually missing. The default destination is **AnKing Step Deck::Paul's Gap Cards**. |
 | Study a chapter together while keeping cards in their home decks | **Create a deck from selected study material → Filtered deck**. Practice starts with rescheduling off. A **Regular subdeck** permanently moves the selected cards to the destination you choose. |
 | Find several chapters in Anki’s Browser | **Copy Search Query**. After applying the chapter tags, paste the combined search into **Browse**. |
 
