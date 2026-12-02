@@ -2,7 +2,7 @@
 
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
 
-**[Download the 1.9.1 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.9.1/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+**[Download the 1.9.2 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.9.2/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
 
 ## Install the beta
 
@@ -26,7 +26,7 @@ Search by textbook, chapter, or workshop. **Show selected** narrows the list to 
 
 Use **Save selection…** to name an exam list. **Load selection…** restores its tag and gap choices and previews them against your current collection. After Apply, **Show cards in Browse** opens the exact cards from that run.
 
-Each chapter shows its active card count and suspension status. Select its name to browse active or due cards. Use the far-right **Suspend** checkbox to hide a chapter. Shared cards stay active by default. You can inspect them before overriding that choice. Review the count and confirm before applying.
+Each chapter shows its active card count and suspension status. Select its name to browse active or due cards. Choose **Suspend chapter** to suspend the whole chapter. To pause just its existing gap cards, check **Suspend gaps only** beside the chapter, then click **Next page** to review the exact count. Regular AnKing cards keep their current state. Shared cards stay active by default. You can inspect them before overriding that choice. Review the count and confirm before applying.
 
 ### Optional study tools
 
