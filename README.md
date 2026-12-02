@@ -2,7 +2,7 @@
 
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
 
-**[Download the 1.9.2 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.9.2/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+**[Download the 1.9.3 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.9.3/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
 
 ## Install the beta
 
@@ -33,7 +33,7 @@ Each chapter shows its active card count and suspension status. Select its name 
 | If you want to… | Choose |
 | --- | --- |
 | Cover assigned material beyond the matched AnKing cards | **Add gap cards** beside each chapter you want to supplement. This adds new cards. Each chapter shows its available count, and the preview shows how many are actually missing. The default destination is **Paul’s Gap Cards** under your detected AnKing deck. |
-| Study a chapter together while keeping cards in their home decks | **Create a deck from selected study material → Filtered deck**. The new filtered deck appears under the AnKing parent you select. New filtered decks have **Reschedule cards based on my answers** checked so reviews update your normal schedule. A **Regular subdeck** permanently moves the selected cards to the destination you choose. |
+| Study a chapter together while keeping cards in their home decks | **Organize selected cards into a deck → Filtered deck**. The new filtered deck appears under the AnKing parent you select. New filtered decks have **Reschedule cards based on my answers** checked so reviews update your normal schedule. A **Regular subdeck** permanently moves the selected cards to the destination you choose. |
 | Find several chapters in Anki’s Browser | **Copy Search Query**. After applying the chapter tags, paste the combined search into **Browse**. |
 
 ## Protect custom tags in AnkiHub
@@ -43,6 +43,12 @@ An AnkiHub update can replace local tags. Protecting your course tags keeps chap
 ## Backups and undo
 
 Before Apply changes your collection, the assistant creates a backup and verifies it by restoring a temporary copy. If verification fails, Apply stops. To reverse a completed run immediately, choose **Edit → Undo PBL Curriculum Assistant**. For later recovery, use **File → Switch Profile → Open Backup** and select the backup shown after Apply. Restoring also rolls back reviews completed since that backup.
+
+## New in 1.9.3
+
+- Anki checks for a new beta once per launch when you open your profile. If one is available, you can install it or keep studying. To get 1.9.3 from an earlier beta, choose **PBL → Check for add-on updates…** and restart Anki after installation.
+- Chapter actions also find matching cards you moved into personal decks. The assistant remembers your AnKing parent deck for each profile, even if you rename it.
+- Under **Study options → Organize selected cards into a deck → Add to an existing deck**, choose a regular deck to change the cards’ home deck, or a filtered deck to add them for the current study session. Rebuilding that filtered deck uses its original saved search.
 
 ## New in 1.9.1
 
