@@ -6,7 +6,9 @@ Find the AnKing cards that go with your problem-based learning (PBL) assignments
 
 ## Install the beta
 
-You’ll need Anki Desktop 25.02 or later and an AnKing deck already installed in your profile.
+Already installed? Choose **PBL → Check for add-on updates…** and restart Anki.
+
+For a first installation, you’ll need Anki Desktop 25.02 or later and an AnKing deck already installed in your profile.
 
 1. Download the file ending in `.ankiaddon` using the link above.
 2. In Anki, open **Tools → Add-ons → Install from file** and choose the downloaded file.
@@ -31,7 +33,7 @@ Each chapter shows its active card count and suspension status. Select its name 
 | If you want to… | Choose |
 | --- | --- |
 | Cover assigned material beyond the matched AnKing cards | **Add gap cards** beside each chapter you want to supplement. This adds new cards. Each chapter shows its available count, and the preview shows how many are actually missing. The default destination is **Paul’s Gap Cards** under your detected AnKing deck. |
-| Study a chapter together while keeping cards in their home decks | **Create a deck from selected study material → Filtered deck**. The new filtered deck appears under the AnKing parent you select. Practice starts with rescheduling off. A **Regular subdeck** permanently moves the selected cards to the destination you choose. |
+| Study a chapter together while keeping cards in their home decks | **Create a deck from selected study material → Filtered deck**. The new filtered deck appears under the AnKing parent you select. In 1.9.0, turn on **Reschedule cards based on my answers** in the filtered deck options if you want reviews to update your normal schedule. A **Regular subdeck** permanently moves the selected cards to the destination you choose. |
 | Find several chapters in Anki’s Browser | **Copy Search Query**. After applying the chapter tags, paste the combined search into **Browse**. |
 
 ## Protect custom tags in AnkiHub
@@ -42,8 +44,21 @@ An AnkiHub update can replace local tags. Protecting your course tags keeps chap
 
 Before Apply changes your collection, the assistant creates a backup and verifies it by restoring a temporary copy. If verification fails, Apply stops. To reverse a completed run immediately, choose **Edit → Undo PBL Curriculum Assistant**. For later recovery, use **File → Switch Profile → Open Backup** and select the backup shown after Apply. Restoring also rolls back reviews completed since that backup.
 
+## Next beta · 1.9.1
+
+The following instructions apply to the 1.9.1 build. The public download above is 1.9.0.
+
+- **Clean up tags.** Choose **PBL → Clean up old PBL tags…** to preview the number of affected notes and filtered decks. Confirm to back up your collection and remove old IDs. Chapter, unit and personal tags stay readable. Gap notes use `PBL::Gap_Cards`. Use **Edit → Undo PBL tag cleanup** immediately afterward to reverse it. Exact old-tag references in saved searches and filtered decks will follow the notes they matched at cleanup time. Use **Copy Search Query** for a fresh chapter search that can pick up future additions.
+- **Study by video.** Choose **PBL → Study by video…**, expand a tagged resource such as Boards & Beyond or Physeo, select videos, and click **Preview cards**. Shared cards count once. Confirm to unsuspend them.
+- **Study options.** Find personal tags, deck destinations and optional deck creation under **Study options** in the chapter picker. New filtered decks start with rescheduling enabled.
+
 ## Updates and beta feedback
 
 Starting with 1.6, **PBL → Check for add-on updates…** gets new installers directly from GitHub. Restart Anki after installing an update. The installer includes a chapter catalog for offline selection. The chapter picker checks Google Drive for newer chapters and downloads supplemental gap files when selected. Neither a GitHub account nor Drive for desktop is required.
 
 If something looks wrong, include your Anki version, add-on version, chapter, and the exact message you saw. Keep personal collection files and backups private. [Report a beta issue](https://github.com/pkrye/pbl-curriculum-assistant/issues)
+
+
+## Request a textbook or chapter
+
+I’ll keep adding textbooks and chapters as I go through med school. If there’s a book or chapter you’d like to see, hit me up in [GitHub Issues](https://github.com/pkrye/pbl-curriculum-assistant/issues).
