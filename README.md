@@ -2,7 +2,7 @@
 
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
 
-**[Download the 1.10.0 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.10.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+**[Download the 1.10.1 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.10.1/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
 
 ## Install the beta
 
@@ -16,7 +16,7 @@ For a first installation, you’ll need Anki Desktop 25.02 or later and an AnKin
 
 ## My chapters
 
-Your Anki home screen shows the chapters you’ve chosen to study. Click **Unsuspend by chapter…** to open the picker. If you started a chapter before this update, select it and click **Apply** once to track it.
+Your Anki home screen shows the chapters you’ve chosen to study in a dark panel with left-aligned rows. Click **Unsuspend by chapter…** to open the picker. If you started a chapter before this update, select it and click **Apply** once to track it.
 
 Each row shows how many cards are unsuspended and what percentage of those cards are new, learning or relearning, or in review. A red title means fewer than half are in review. Yellow means at least half, and green means all. Gray means you haven’t started tracking that chapter or all its cards are suspended. An **AI summary** link appears when a summary is available.
 
@@ -71,6 +71,8 @@ Starting with 1.6, **PBL → Check for add-on updates…** gets new installers d
 
 If something looks wrong, include your Anki version, add-on version, chapter, and the exact message you saw. Keep personal collection files and backups private. [Report a beta issue](https://github.com/pkrye/pbl-curriculum-assistant/issues)
 
+
+Open **PBL → About…** for a note from Paul and a link to his Ko-fi.
 
 ## Request a textbook or chapter
 
