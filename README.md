@@ -2,7 +2,7 @@
 
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
 
-**[Download the 1.9.3 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.9.3/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+**[Download the 1.10.0 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.10.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
 
 ## Install the beta
 
@@ -13,6 +13,14 @@ For a first installation, you’ll need Anki Desktop 25.02 or later and an AnKin
 1. Download the file ending in `.ankiaddon` using the link above.
 2. In Anki, open **Tools → Add-ons → Install from file** and choose the downloaded file.
 3. Restart Anki. You’ll see **PBL** in the menu bar beside **File** and **Edit**.
+
+## My chapters
+
+Your Anki home screen shows the chapters you’ve chosen to study. Click **Unsuspend by chapter…** to open the picker. If you started a chapter before this update, select it and click **Apply** once to track it.
+
+Each row shows how many cards are unsuspended and what percentage of those cards are new, learning or relearning, or in review. A red title means fewer than half are in review. Yellow means at least half, and green means all. Gray means you haven’t started tracking that chapter or all its cards are suspended. An **AI summary** link appears when a summary is available.
+
+Section 4B now includes Golan 15, *Cholinergic Pharmacology*, with 61 optional gap cards. The first time you open Anki after updating, you’ll see a short note about these changes.
 
 ## Study your first chapter
 
