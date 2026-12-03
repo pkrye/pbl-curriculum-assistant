@@ -2,11 +2,13 @@
 
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
 
-**[Download the 1.10.1 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.10.1/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+**[Download the 1.11.0 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.11.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
 
 ## Install the beta
 
 Already installed? Choose **PBL → Check for add-on updates…** and restart Anki.
+
+In **PBL → Choose chapters…**, expand Robbins 12 or 15 to select an individual assigned reading. **All assigned parts** selects the chapter’s assigned readings together. **All assigned gaps** includes their supplemental notes. Shared notes count once in the preview.
 
 For a first installation, you’ll need Anki Desktop 25.02 or later and an AnKing deck already installed in your profile.
 
