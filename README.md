@@ -1,5 +1,7 @@
 # PBL Curriculum Assistant
 
+Spend more time studying and less time preparing to study. 
+
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
 
 **[Download the 1.11.0 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.11.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
