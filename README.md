@@ -4,7 +4,7 @@ Spend more time studying and less time preparing to study.
 
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or EKG workshop, preview the matching cards in your collection, and unsuspend them for study.
 
-**[Download the 1.11.0 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.11.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+**[Download the 1.11.1 beta for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.11.1/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
 
 ## Install the beta
 
@@ -78,6 +78,6 @@ If something looks wrong, include your Anki version, add-on version, chapter, an
 
 Open **PBL → About…** for a note from Paul and a link to his Ko-fi.
 
-## Request a textbook or chapter
+## Request a feature or study content
 
-I’ll keep adding textbooks and chapters as I go through med school. If there’s a book or chapter you’d like to see, hit me up in [GitHub Issues](https://github.com/pkrye/pbl-curriculum-assistant/issues).
+I’ll keep adding textbooks and chapters as I go through med school. Choose **PBL → Request a feature or study content…** to suggest a textbook, chapter, workshop, or improvement. You can also use the [anonymous student request form](https://docs.google.com/forms/d/e/1FAIpQLSf8NDcqpRHYNIzpYmZG6yX-DXaqDGac2Ubir2yR2nG4OtnoHg/viewform).
