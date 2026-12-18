@@ -4,7 +4,15 @@ Spend more time studying and less time preparing to study.
 
 Find the AnKing cards that go with your problem-based learning (PBL) assignments. Choose a textbook chapter or workshop, preview the matching cards in your collection, and unsuspend them for study.
 
-**[Download version 1.13.0 for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.13.0/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+**[Download version 1.13.1 for Anki Desktop](https://github.com/pkrye/pbl-curriculum-assistant/releases/download/v1.13.1/PBL-Curriculum-Assistant.ankiaddon)** · [All releases](https://github.com/pkrye/pbl-curriculum-assistant/releases)
+
+## Choose what appears on your home screen · [1.13.1](https://github.com/pkrye/pbl-curriculum-assistant/releases/tag/v1.13.1)
+
+Click **Edit visible chapters** beside **My chapters**. Search and check individual readings, choose **Started only**, or use **Hide all** to clear the list. The edit button stays available.
+
+To select by unit, choose a tag from your own collection, such as `PBL::Unit_2_2026`. **Only this unit** replaces your choices. **Add unit** combines units. Shared notes can match several chapters, so review the checkmarks before clicking **Save**.
+
+Your list stays fixed for this profile until you edit it. Choose **Use the default view** to put started chapters first and automatically include future chapters again. Changing visibility leaves your cards, tags, and review history untouched.
 
 ## What’s new in 1.13.0
 
